@@ -1,5 +1,19 @@
 # What's quickDBExplorer?
 
+Front End tool for Microsoft SQL Server 2014/2012/2008R2/2008/2000/2005
+this tool can follows
+
+*     make insert script from data
+*     make csv/tsv files from data
+*     load data to table from file or Clipboard
+*     make field list
+*     view & edit table data quickly
+*     view index information
+    etc... 
+
+These results are output to a clipboard or a file.
+Run under .NET Framework 3.5 SP1 
+
 ## quickDBExplorer
  は Microsoft 社のSQL SERVER (2014/2012/2008R2/2008/2005/2000)を利用している開発者向けの補助ツールです
 .NET Framework 3.5上で動作する、データベースアプリケーションの開発者向けのMDI形式の補助ツールです。エンタープライズマネージャーやクエリアナライザでは用意されていない機能を実現したり、使いにくい機能を補助する目的に作成されました(完全な置き換えは目標としていません)。 特にテーブルに対する処理に特化しています。
@@ -29,33 +43,22 @@
 
 ## Announce!
 
-    2.3.0 Release版のダウンロードが可能になりました。 最新の更新情報・変更情報はこちら 
+    2.3.0 Release版のダウンロードが可能になりました。 最新の更新情報・変更情報は[こちら](https://github.com/qdbe/quickdbexplorer/releases/tag/2.3.0.Release) 
 
 ## Documents
 
-##     開発環境
-    Release 2.3.0 用ヘルプファイル
-    Release 2.2.0 用ヘルプファイル
-    Release 2.1.0 用ヘルプファイル
+## 開発環境
+    [Release 2.3.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.3.0/quickDBExplorerHelp.htm)
+    [Release 2.2.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.2.0/quickDBExplorerHelp.htm)
+    [Release 2.1.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.1.0/quickDBExplorerHelp.htm)
     Release 2.0.1 用ヘルプファイル
     Release 2.0.0 用ヘルプファイル
     Release 1.5.0 用ヘルプファイル 
 
 ## ScreenShot
+
+![ScreenShot](https://raw.githubusercontent.com/qdbe/quickdbexplorer/master/quickDBExplorer/%E7%94%BB%E5%83%8F/ScreenShot.png)
+
 ## その他公開場所
-ここでも公開しています Vector
+ここでも公開しています [Vector](http://www.vector.co.jp/soft/winnt/business/se431473.html)
 
-## English
-Front End tool for Microsoft SQL Server 2014/2012/2008R2/2008/2000/2005
-this tool can follows
-
-    make insert script from data
-    make csv/tsv files from data
-    load data to table from file or Clipboard
-    make field list
-    view & edit table data quickly
-    view index information
-    etc... 
-
-These results are output to a clipboard or a file.
-Run under .NET Framework 3.5 SP1 
