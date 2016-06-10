@@ -48,12 +48,12 @@ Run under .NET Framework 3.5 SP1
 ## Documents
 
 ## 開発環境
-    [Release 2.3.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.3.0/quickDBExplorerHelp.htm)
-    [Release 2.2.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.2.0/quickDBExplorerHelp.htm)
-    [Release 2.1.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.1.0/quickDBExplorerHelp.htm)
-    Release 2.0.1 用ヘルプファイル
-    Release 2.0.0 用ヘルプファイル
-    Release 1.5.0 用ヘルプファイル 
+*     [Release 2.3.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.3.0/quickDBExplorerHelp.htm)
+*     [Release 2.2.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.2.0/quickDBExplorerHelp.htm)
+*     [Release 2.1.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.1.0/quickDBExplorerHelp.htm)
+*     Release 2.0.1 用ヘルプファイル
+*     Release 2.0.0 用ヘルプファイル
+*     Release 1.5.0 用ヘルプファイル 
 
 ## ScreenShot
 
