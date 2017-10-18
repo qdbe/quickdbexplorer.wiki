@@ -1,4 +1,3 @@
-#labels Featured
 =2.3Releaseから2.4Releaseへの変更点一覧=
 
  * SQL SERVER 2016 への対応
