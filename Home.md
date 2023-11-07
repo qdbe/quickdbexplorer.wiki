@@ -51,16 +51,17 @@ Run under .NET Framework 3.5 SP1 or .NET Framework 4.5 or later
 ## Documents
 
 ## 開発環境
-     [Release 2.7.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.7.0/quickDBExplorerHelp.htm)
-     [Release 2.6.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.6.0/quickDBExplorerHelp.htm)
-     [Release 2.5.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.5.0/quickDBExplorerHelp.htm)
-     [Release 2.4.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.4.0/quickDBExplorerHelp.htm)
-     [Release 2.3.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.3.0/quickDBExplorerHelp.htm)
-     [Release 2.2.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.2.0/quickDBExplorerHelp.htm)
-     [Release 2.1.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.1.0/quickDBExplorerHelp.htm)
-     [Release 2.0.1 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.0.1/quickDBExplorerHelp.htm)
-     [Release 2.0.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.0/quickDBExplorerHelp.htm)
-     [Release 1.5.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/1.5.0/quickDBExplorerHelp.htm)
+
+*  [Release 2.7.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.7.0/quickDBExplorerHelp.htm)
+*  [Release 2.6.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.6.0/quickDBExplorerHelp.htm)
+*  [Release 2.5.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.5.0/quickDBExplorerHelp.htm)
+*  [Release 2.4.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.4.0/quickDBExplorerHelp.htm)
+*  [Release 2.3.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.3.0/quickDBExplorerHelp.htm)
+*  [Release 2.2.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.2.0/quickDBExplorerHelp.htm)
+*  [Release 2.1.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.1.0/quickDBExplorerHelp.htm)
+*  [Release 2.0.1 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.0.1/quickDBExplorerHelp.htm) 
+*  [Release 2.0.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/2.0/quickDBExplorerHelp.htm)
+*  [Release 1.5.0 用ヘルプファイル](http://quickdbexplorer.sakura.ne.jp/help/1.5.0/quickDBExplorerHelp.htm)
 
 ## ScreenShot
 
