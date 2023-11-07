@@ -1,6 +1,6 @@
 #labels Featured
 =Announce! & 更新情報=
-##  2023/11/10
+##  2023/11/2
 * 2.7 Release版のダウンロードが可能です。ただしインストーラはついていないので解凍して任意のフォルダに配置してください。
 * 2.7 Release版の更新内容についてはこちらを参照してください [27ReleaseChanges](27ReleaseChanges)
 
